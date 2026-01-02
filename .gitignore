@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output (if any)
+dist/
+build/
+
+# Coverage reports
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+.tmp/
+.cache/
+
+# Database files (local only)
+*.sqlite
+*.db
+
+# Optional: uploads (if user-uploaded files are not versioned)
+uploads/
+
+# PM2
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional: ESLint cache
+.eslintcache
